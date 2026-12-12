@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T23:56:25.125Z",
+  "generated_at": "2026-12-12T22:44:25.256Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 95,
+    "performance": 79,
     "accessibility": 100,
-    "best-practices": 78,
+    "best-practices": 100,
     "seo": 100,
     "pwa": 63
   },
@@ -17,27 +17,27 @@
           "base 64 encoder"
         ],
         "clicks": 1,
-        "impressions": 22,
-        "ctr": 0.045454545454545456,
-        "position": 22.90909090909091
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 20.61904761904762
       },
       {
         "keys": [
           "base64 encode"
         ],
         "clicks": 1,
-        "impressions": 133,
-        "ctr": 0.007518796992481203,
-        "position": 52.58646616541353
+        "impressions": 129,
+        "ctr": 0.007751937984496124,
+        "position": 52.69767441860465
       },
       {
         "keys": [
           "base64 encoder"
         ],
         "clicks": 1,
-        "impressions": 83,
-        "ctr": 0.012048192771084338,
-        "position": 50.975903614457835
+        "impressions": 81,
+        "ctr": 0.012345679012345678,
+        "position": 50.82716049382716
       },
       {
         "keys": [
@@ -199,36 +199,27 @@
           "https://bracketly.pages.dev/tools/base64/"
         ],
         "clicks": 3,
-        "impressions": 691,
-        "ctr": 0.004341534008683068,
-        "position": 44.07959479015919
-      },
-      {
-        "keys": [
-          "https://bracketly.pages.dev/tools/citations-viewer/"
-        ],
-        "clicks": 1,
-        "impressions": 42,
-        "ctr": 0.023809523809523808,
-        "position": 24.61904761904762
+        "impressions": 680,
+        "ctr": 0.004411764705882353,
+        "position": 43.52794117647059
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/timestamp-converter/"
         ],
         "clicks": 1,
-        "impressions": 16,
-        "ctr": 0.0625,
-        "position": 13.75
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 12.476190476190476
       },
       {
         "keys": [
           "https://bracketly.pages.dev/"
         ],
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 34,
         "ctr": 0,
-        "position": 9.266666666666667
+        "position": 8.352941176470587
       },
       {
         "keys": [
@@ -268,12 +259,21 @@
       },
       {
         "keys": [
+          "https://bracketly.pages.dev/tools/citations-viewer/"
+        ],
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 22.375
+      },
+      {
+        "keys": [
           "https://bracketly.pages.dev/tools/claude-memory-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 28.25
+        "position": 15.333333333333334
       },
       {
         "keys": [
@@ -307,18 +307,18 @@
           "https://bracketly.pages.dev/tools/gemini-signature-validator/"
         ],
         "clicks": 0,
-        "impressions": 55,
+        "impressions": 56,
         "ctr": 0,
-        "position": 10.181818181818182
+        "position": 10.107142857142858
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/hash-generator/"
         ],
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr": 0,
-        "position": 17.636363636363637
+        "position": 19.75
       },
       {
         "keys": [
@@ -334,18 +334,18 @@
           "https://bracketly.pages.dev/tools/mcp-migration-checker/"
         ],
         "clicks": 0,
-        "impressions": 154,
+        "impressions": 157,
         "ctr": 0,
-        "position": 32.04545454545455
+        "position": 32.18471337579618
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/mcp-server-json-validator/"
         ],
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 21,
         "ctr": 0,
-        "position": 15.95
+        "position": 15.476190476190476
       },
       {
         "keys": [
@@ -387,7 +387,13 @@
   "last_7_days": {
     "daily_pageloads": [
       {
-        "count": 6,
+        "count": 3,
+        "dimensions": {
+          "date": "2026-12-12"
+        }
+      },
+      {
+        "count": 7,
         "dimensions": {
           "date": "2026-12-11"
         }
@@ -427,28 +433,22 @@
         "dimensions": {
           "date": "2026-12-05"
         }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-04"
-        }
       }
     ],
-    "total_pageloads": 14,
+    "total_pageloads": 17,
     "top_requests": [
       {
-        "count": 6,
+        "count": 7,
         "dimensions": {
-          "countryName": "US",
+          "countryName": "CN",
           "refererHost": "",
           "requestPath": "/"
         }
       },
       {
-        "count": 4,
+        "count": 6,
         "dimensions": {
-          "countryName": "CN",
+          "countryName": "US",
           "refererHost": "",
           "requestPath": "/"
         }
