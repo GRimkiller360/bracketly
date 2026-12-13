@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T22:44:25.256Z",
+  "generated_at": "2026-12-13T22:17:56.707Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 79,
+    "performance": 40,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100,
@@ -14,30 +14,12 @@
     "top_queries": [
       {
         "keys": [
-          "base 64 encoder"
-        ],
-        "clicks": 1,
-        "impressions": 21,
-        "ctr": 0.047619047619047616,
-        "position": 20.61904761904762
-      },
-      {
-        "keys": [
-          "base64 encode"
-        ],
-        "clicks": 1,
-        "impressions": 129,
-        "ctr": 0.007751937984496124,
-        "position": 52.69767441860465
-      },
-      {
-        "keys": [
           "base64 encoder"
         ],
         "clicks": 1,
-        "impressions": 81,
-        "ctr": 0.012345679012345678,
-        "position": 50.82716049382716
+        "impressions": 80,
+        "ctr": 0.0125,
+        "position": 50.6
       },
       {
         "keys": [
@@ -179,9 +161,9 @@
           "b64 decode"
         ],
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 18,
         "ctr": 0,
-        "position": 42.8235294117647
+        "position": 44.27777777777778
       },
       {
         "keys": [
@@ -191,6 +173,24 @@
         "impressions": 1,
         "ctr": 0,
         "position": 20
+      },
+      {
+        "keys": [
+          "b64 encode"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 55.166666666666664
+      },
+      {
+        "keys": [
+          "b64 encoding"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 39
       }
     ],
     "top_pages": [
@@ -198,37 +198,37 @@
         "keys": [
           "https://bracketly.pages.dev/tools/base64/"
         ],
-        "clicks": 3,
-        "impressions": 680,
-        "ctr": 0.004411764705882353,
-        "position": 43.52794117647059
+        "clicks": 1,
+        "impressions": 701,
+        "ctr": 0.0014265335235378032,
+        "position": 43.25962910128388
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/timestamp-converter/"
         ],
         "clicks": 1,
-        "impressions": 21,
-        "ctr": 0.047619047619047616,
-        "position": 12.476190476190476
+        "impressions": 35,
+        "ctr": 0.02857142857142857,
+        "position": 13.628571428571428
       },
       {
         "keys": [
           "https://bracketly.pages.dev/"
         ],
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 37,
         "ctr": 0,
-        "position": 8.352941176470587
+        "position": 7.972972972972973
       },
       {
         "keys": [
           "https://bracketly.pages.dev/about/"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 9.333333333333334
+        "position": 9.25
       },
       {
         "keys": [
@@ -262,9 +262,9 @@
           "https://bracketly.pages.dev/tools/citations-viewer/"
         ],
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 42,
         "ctr": 0,
-        "position": 22.375
+        "position": 23.047619047619047
       },
       {
         "keys": [
@@ -298,18 +298,18 @@
           "https://bracketly.pages.dev/tools/embedding-truncator/"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0,
-        "position": 4.857142857142858
+        "position": 4.375
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/gemini-signature-validator/"
         ],
         "clicks": 0,
-        "impressions": 56,
+        "impressions": 60,
         "ctr": 0,
-        "position": 10.107142857142858
+        "position": 9.983333333333333
       },
       {
         "keys": [
@@ -325,27 +325,36 @@
           "https://bracketly.pages.dev/tools/json-formatter/"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 1
+        "position": 3.3333333333333335
+      },
+      {
+        "keys": [
+          "https://bracketly.pages.dev/tools/jwt-decoder/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/mcp-migration-checker/"
         ],
         "clicks": 0,
-        "impressions": 157,
+        "impressions": 156,
         "ctr": 0,
-        "position": 32.18471337579618
+        "position": 32.48717948717949
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/mcp-server-json-validator/"
         ],
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 22,
         "ctr": 0,
-        "position": 15.476190476190476
+        "position": 15.227272727272727
       },
       {
         "keys": [
@@ -361,18 +370,9 @@
           "https://bracketly.pages.dev/tools/mcp-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 27,
         "ctr": 0,
-        "position": 45.03846153846154
-      },
-      {
-        "keys": [
-          "https://bracketly.pages.dev/tools/otel-genai-span-validator/"
-        ],
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 42.142857142857146
+        "position": 44.81481481481482
       }
     ]
   },
@@ -387,7 +387,7 @@
   "last_7_days": {
     "daily_pageloads": [
       {
-        "count": 3,
+        "count": 4,
         "dimensions": {
           "date": "2026-12-12"
         }
@@ -426,12 +426,6 @@
         "count": 2,
         "dimensions": {
           "date": "2026-12-06"
-        }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-05"
         }
       }
     ],
