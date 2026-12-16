@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T02:44:36.477Z",
+  "generated_at": "2026-12-16T02:40:09.167Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 82,
+    "performance": 74,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100,
@@ -17,9 +17,9 @@
           "base64 encoder"
         ],
         "clicks": 1,
-        "impressions": 74,
-        "ctr": 0.013513513513513514,
-        "position": 48.472972972972975
+        "impressions": 76,
+        "ctr": 0.013157894736842105,
+        "position": 47.75
       },
       {
         "keys": [
@@ -71,9 +71,9 @@
           "agent skills skill.md frontmatter fields name description license allowed-tools compatibility metadata spec"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 28
+        "position": 26
       },
       {
         "keys": [
@@ -116,9 +116,9 @@
           "agentskills.io specification skill.md frontmatter fields name description license allowed-tools compatibility metadata"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 34.75
+        "position": 35.5
       },
       {
         "keys": [
@@ -161,9 +161,9 @@
           "b64 decode"
         ],
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 16,
         "ctr": 0,
-        "position": 44.27777777777778
+        "position": 40.5
       },
       {
         "keys": [
@@ -188,9 +188,9 @@
           "b64 encoding"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 39
+        "position": 11
       }
     ],
     "top_pages": [
@@ -199,27 +199,27 @@
           "https://bracketly.pages.dev/tools/base64/"
         ],
         "clicks": 1,
-        "impressions": 707,
-        "ctr": 0.0014144271570014145,
-        "position": 40.91371994342291
+        "impressions": 689,
+        "ctr": 0.001451378809869376,
+        "position": 39.83744557329463
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/timestamp-converter/"
         ],
         "clicks": 1,
-        "impressions": 40,
-        "ctr": 0.025,
-        "position": 15.775
+        "impressions": 42,
+        "ctr": 0.023809523809523808,
+        "position": 17.11904761904762
       },
       {
         "keys": [
           "https://bracketly.pages.dev/"
         ],
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 37,
         "ctr": 0,
-        "position": 8.142857142857142
+        "position": 8.162162162162161
       },
       {
         "keys": [
@@ -244,9 +244,9 @@
           "https://bracketly.pages.dev/tools/agent-plugin-validator/"
         ],
         "clicks": 0,
-        "impressions": 106,
+        "impressions": 109,
         "ctr": 0,
-        "position": 34.25471698113208
+        "position": 33.972477064220186
       },
       {
         "keys": [
@@ -264,7 +264,7 @@
         "clicks": 0,
         "impressions": 40,
         "ctr": 0,
-        "position": 23.3
+        "position": 24.1
       },
       {
         "keys": [
@@ -298,9 +298,9 @@
           "https://bracketly.pages.dev/tools/embedding-truncator/"
         ],
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 17,
         "ctr": 0,
-        "position": 6.333333333333333
+        "position": 11.588235294117647
       },
       {
         "keys": [
@@ -343,9 +343,9 @@
           "https://bracketly.pages.dev/tools/mcp-migration-checker/"
         ],
         "clicks": 0,
-        "impressions": 145,
+        "impressions": 147,
         "ctr": 0,
-        "position": 33.08965517241379
+        "position": 33.285714285714285
       },
       {
         "keys": [
@@ -370,9 +370,9 @@
           "https://bracketly.pages.dev/tools/mcp-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 29,
         "ctr": 0,
-        "position": 43.714285714285715
+        "position": 44.6551724137931
       }
     ]
   },
@@ -386,6 +386,18 @@
   },
   "last_7_days": {
     "daily_pageloads": [
+      {
+        "count": 1,
+        "dimensions": {
+          "date": "2026-12-16"
+        }
+      },
+      {
+        "count": 4,
+        "dimensions": {
+          "date": "2026-12-15"
+        }
+      },
       {
         "count": 1,
         "dimensions": {
@@ -421,15 +433,9 @@
         "dimensions": {
           "date": "2026-12-09"
         }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-08"
-        }
       }
     ],
-    "total_pageloads": 16,
+    "total_pageloads": 20,
     "top_requests": [
       {
         "count": 7,
@@ -458,9 +464,41 @@
       {
         "count": 1,
         "dimensions": {
+          "countryName": "ZA",
+          "refererHost": "",
+          "requestPath": "/"
+        }
+      },
+      {
+        "count": 1,
+        "dimensions": {
           "countryName": "US",
           "refererHost": "",
           "requestPath": "/tools/base64/"
+        }
+      },
+      {
+        "count": 1,
+        "dimensions": {
+          "countryName": "ZA",
+          "refererHost": "www.google.com",
+          "requestPath": "/about/"
+        }
+      },
+      {
+        "count": 1,
+        "dimensions": {
+          "countryName": "FR",
+          "refererHost": "",
+          "requestPath": "/"
+        }
+      },
+      {
+        "count": 1,
+        "dimensions": {
+          "countryName": "ZA",
+          "refererHost": "bracketly.pages.dev",
+          "requestPath": "/"
         }
       },
       {
