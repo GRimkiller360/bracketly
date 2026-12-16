@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T02:40:09.167Z",
+  "generated_at": "2026-12-16T17:36:38.580Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 74,
+    "performance": 78,
     "accessibility": 100,
-    "best-practices": 100,
+    "best-practices": 78,
     "seo": 100,
     "pwa": 63
   },
@@ -387,7 +387,7 @@
   "last_7_days": {
     "daily_pageloads": [
       {
-        "count": 1,
+        "count": 2,
         "dimensions": {
           "date": "2026-12-16"
         }
@@ -435,7 +435,7 @@
         }
       }
     ],
-    "total_pageloads": 20,
+    "total_pageloads": 21,
     "top_requests": [
       {
         "count": 7,
@@ -446,7 +446,7 @@
         }
       },
       {
-        "count": 5,
+        "count": 6,
         "dimensions": {
           "countryName": "US",
           "refererHost": "",
