@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T17:36:38.580Z",
+  "generated_at": "2026-12-17T13:47:22.474Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 78,
+    "performance": 91,
     "accessibility": 100,
     "best-practices": 78,
     "seo": 100,
@@ -17,9 +17,9 @@
           "base64 encoder"
         ],
         "clicks": 1,
-        "impressions": 76,
-        "ctr": 0.013157894736842105,
-        "position": 47.75
+        "impressions": 75,
+        "ctr": 0.013333333333333334,
+        "position": 47.52
       },
       {
         "keys": [
@@ -116,9 +116,9 @@
           "agentskills.io specification skill.md frontmatter fields name description license allowed-tools compatibility metadata"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 35.5
+        "position": 26
       },
       {
         "keys": [
@@ -134,9 +134,9 @@
           "antigravity skills skill.md .agents/skills frontmatter name description allowed-tools"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 32.5
+        "position": 32
       },
       {
         "keys": [
@@ -161,9 +161,9 @@
           "b64 decode"
         ],
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 13,
         "ctr": 0,
-        "position": 40.5
+        "position": 32.769230769230774
       },
       {
         "keys": [
@@ -199,27 +199,27 @@
           "https://bracketly.pages.dev/tools/base64/"
         ],
         "clicks": 1,
-        "impressions": 689,
-        "ctr": 0.001451378809869376,
-        "position": 39.83744557329463
+        "impressions": 663,
+        "ctr": 0.0015082956259426848,
+        "position": 39.02413273001508
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/timestamp-converter/"
         ],
         "clicks": 1,
-        "impressions": 42,
-        "ctr": 0.023809523809523808,
-        "position": 17.11904761904762
+        "impressions": 44,
+        "ctr": 0.022727272727272728,
+        "position": 16.772727272727273
       },
       {
         "keys": [
           "https://bracketly.pages.dev/"
         ],
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 39,
         "ctr": 0,
-        "position": 8.162162162162161
+        "position": 8.128205128205128
       },
       {
         "keys": [
@@ -244,9 +244,9 @@
           "https://bracketly.pages.dev/tools/agent-plugin-validator/"
         ],
         "clicks": 0,
-        "impressions": 109,
+        "impressions": 112,
         "ctr": 0,
-        "position": 33.972477064220186
+        "position": 33.857142857142854
       },
       {
         "keys": [
@@ -271,9 +271,9 @@
           "https://bracketly.pages.dev/tools/claude-memory-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 15.333333333333334
+        "position": 13.25
       },
       {
         "keys": [
@@ -298,9 +298,9 @@
           "https://bracketly.pages.dev/tools/embedding-truncator/"
         ],
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 18,
         "ctr": 0,
-        "position": 11.588235294117647
+        "position": 11.444444444444445
       },
       {
         "keys": [
@@ -325,9 +325,9 @@
           "https://bracketly.pages.dev/tools/json-formatter/"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 16
+        "position": 15.2
       },
       {
         "keys": [
@@ -343,9 +343,9 @@
           "https://bracketly.pages.dev/tools/mcp-migration-checker/"
         ],
         "clicks": 0,
-        "impressions": 147,
+        "impressions": 144,
         "ctr": 0,
-        "position": 33.285714285714285
+        "position": 33.104166666666664
       },
       {
         "keys": [
@@ -387,7 +387,7 @@
   "last_7_days": {
     "daily_pageloads": [
       {
-        "count": 2,
+        "count": 3,
         "dimensions": {
           "date": "2026-12-16"
         }
@@ -426,12 +426,6 @@
         "count": 1,
         "dimensions": {
           "date": "2026-12-10"
-        }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-09"
         }
       }
     ],
