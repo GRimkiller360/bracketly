@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T12:53:05.876Z",
+  "generated_at": "2026-12-21T16:16:01.785Z",
   "site_status_code": "200",
   "broken_pages": [],
   "lighthouse": {
-    "performance": 96,
+    "performance": 87,
     "accessibility": 100,
-    "best-practices": 96,
+    "best-practices": 100,
     "seo": 100,
     "pwa": 63
   },
@@ -17,9 +17,9 @@
           "base64 encoder"
         ],
         "clicks": 1,
-        "impressions": 61,
-        "ctr": 0.01639344262295082,
-        "position": 48.50819672131148
+        "impressions": 59,
+        "ctr": 0.01694915254237288,
+        "position": 47.76271186440678
       },
       {
         "keys": [
@@ -107,18 +107,9 @@
           "b64 decode"
         ],
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0,
-        "position": 31.818181818181817
-      },
-      {
-        "keys": [
-          "b64 decoder"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 20
+        "position": 33.8
       },
       {
         "keys": [
@@ -167,15 +158,6 @@
       },
       {
         "keys": [
-          "bas64 decode"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 10
-      },
-      {
-        "keys": [
           "bas64 encode"
         ],
         "clicks": 0,
@@ -191,6 +173,24 @@
         "impressions": 9,
         "ctr": 0,
         "position": 37.888888888888886
+      },
+      {
+        "keys": [
+          "base 64 code"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "base 64 coder"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81
       }
     ],
     "top_pages": [
@@ -208,18 +208,18 @@
           "https://bracketly.pages.dev/tools/base64/"
         ],
         "clicks": 1,
-        "impressions": 578,
-        "ctr": 0.0017301038062283738,
-        "position": 37.03287197231834
+        "impressions": 553,
+        "ctr": 0.0018083182640144665,
+        "position": 36.70343580470163
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/citations-viewer/"
         ],
         "clicks": 1,
-        "impressions": 39,
-        "ctr": 0.02564102564102564,
-        "position": 25.256410256410255
+        "impressions": 36,
+        "ctr": 0.027777777777777776,
+        "position": 26.27777777777778
       },
       {
         "keys": [
@@ -253,27 +253,27 @@
           "https://bracketly.pages.dev/tools/agent-plugin-validator/"
         ],
         "clicks": 0,
-        "impressions": 119,
+        "impressions": 118,
         "ctr": 0,
-        "position": 33.15126050420168
+        "position": 33.398305084745765
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/ai-sdk-stream-debugger/"
         ],
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 7,
         "ctr": 0,
-        "position": 32.44444444444444
+        "position": 36.42857142857143
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/claude-memory-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 13.25
+        "position": 12
       },
       {
         "keys": [
@@ -298,18 +298,18 @@
           "https://bracketly.pages.dev/tools/embedding-truncator/"
         ],
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 27,
         "ctr": 0,
-        "position": 12.384615384615385
+        "position": 12.592592592592593
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/gemini-signature-validator/"
         ],
         "clicks": 0,
-        "impressions": 53,
+        "impressions": 49,
         "ctr": 0,
-        "position": 9.660377358490566
+        "position": 9.816326530612244
       },
       {
         "keys": [
@@ -343,18 +343,18 @@
           "https://bracketly.pages.dev/tools/mcp-migration-checker/"
         ],
         "clicks": 0,
-        "impressions": 130,
+        "impressions": 121,
         "ctr": 0,
-        "position": 35.60769230769231
+        "position": 36.33884297520661
       },
       {
         "keys": [
           "https://bracketly.pages.dev/tools/mcp-server-json-validator/"
         ],
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 21,
         "ctr": 0,
-        "position": 14.652173913043478
+        "position": 15.285714285714286
       },
       {
         "keys": [
@@ -370,9 +370,9 @@
           "https://bracketly.pages.dev/tools/mcp-tool-validator/"
         ],
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 32,
         "ctr": 0,
-        "position": 46.225806451612904
+        "position": 45.03125
       }
     ]
   },
@@ -385,51 +385,8 @@
     "ad_unit_rendering": true
   },
   "last_7_days": {
-    "daily_pageloads": [
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-19"
-        }
-      },
-      {
-        "count": 3,
-        "dimensions": {
-          "date": "2026-12-18"
-        }
-      },
-      {
-        "count": 2,
-        "dimensions": {
-          "date": "2026-12-17"
-        }
-      },
-      {
-        "count": 3,
-        "dimensions": {
-          "date": "2026-12-16"
-        }
-      },
-      {
-        "count": 4,
-        "dimensions": {
-          "date": "2026-12-15"
-        }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-14"
-        }
-      },
-      {
-        "count": 1,
-        "dimensions": {
-          "date": "2026-12-13"
-        }
-      }
-    ],
-    "total_pageloads": 15,
+    "daily_pageloads": [],
+    "total_pageloads": 0,
     "top_requests": [
       {
         "count": 7,
@@ -445,6 +402,14 @@
           "countryName": "US",
           "refererHost": "",
           "requestPath": "/tools/base64/"
+        }
+      },
+      {
+        "count": 2,
+        "dimensions": {
+          "countryName": "CN",
+          "refererHost": "",
+          "requestPath": "/"
         }
       },
       {
@@ -469,6 +434,14 @@
           "countryName": "ZA",
           "refererHost": "www.google.com",
           "requestPath": "/about/"
+        }
+      },
+      {
+        "count": 1,
+        "dimensions": {
+          "countryName": "US",
+          "refererHost": "www.aocr.org",
+          "requestPath": "/tools/otel-genai-span-validator/"
         }
       },
       {
